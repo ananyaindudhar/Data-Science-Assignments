@@ -1,6 +1,6 @@
 ﻿# ExcelR Data Science Assignment Repository
 
-This repository hosts *20 fully solved assignments* that cover the entire Data Science and Machine Learning workflow from scratch to advanced topics.
+This repository hosts 20 fully solved assignments that cover the entire Data Science and Machine Learning workflow from scratch to advanced topics.
 
 ## List of Assignments
 1. Python Fundamentals  
